@@ -1,0 +1,125 @@
+{
+  "project_info": {
+    "project_number": "149280405213",
+    "firebase_url": "https://miniproject-1fe84-default-rtdb.firebaseio.com",
+    "project_id": "miniproject-1fe84",
+    "storage_bucket": "miniproject-1fe84.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149280405213:android:3bba5b9435d650ef194d34",
+        "android_client_info": {
+          "package_name": "com.example.admin_cleanify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGh__iMpGCnEkF1teMfTQ9uJ5FmtxAc0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149280405213:android:9f16de169ed996f6194d34",
+        "android_client_info": {
+          "package_name": "com.example.admin_pannel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGh__iMpGCnEkF1teMfTQ9uJ5FmtxAc0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149280405213:android:f6b19b640bd2a14a194d34",
+        "android_client_info": {
+          "package_name": "com.example.cleaner_dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGh__iMpGCnEkF1teMfTQ9uJ5FmtxAc0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149280405213:android:48e08757a6fe0671194d34",
+        "android_client_info": {
+          "package_name": "com.example.cleanify"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGh__iMpGCnEkF1teMfTQ9uJ5FmtxAc0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149280405213:android:2aaab805c58cbf06194d34",
+        "android_client_info": {
+          "package_name": "com.example.cleanify_admin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGh__iMpGCnEkF1teMfTQ9uJ5FmtxAc0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:149280405213:android:2693d1e1d729cfca194d34",
+        "android_client_info": {
+          "package_name": "com.example.miniproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGh__iMpGCnEkF1teMfTQ9uJ5FmtxAc0U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
